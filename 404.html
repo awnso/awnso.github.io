@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>awnso</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="A chess clock for two players." />
+    <meta name="theme-color" content="#141312" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="awnso" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <style>
+      html, body { height: 100%; margin: 0; background: #141312; overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-text-size-adjust: 100%; }
+      body { position: fixed; inset: 0; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+      input { -webkit-user-select: text; user-select: text; }
+      #root { display: flex; height: 100%; flex: 1; }
+      #launch { width: 240px; margin: auto; }
+    </style>
+  <link rel="icon" href="/favicon.ico"/></head>
+  <body>
+    <noscript>awnso needs JavaScript.</noscript>
+    <!-- The lettering shows until the app replaces it. -->
+    <div id="root"><img id="launch" src="/wordmark.png" alt="awnso" /></div>
+    <script>
+      if ('serviceWorker' in navigator && location.hostname !== 'localhost') navigator.serviceWorker.register('/sw.js');
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+      // The clock listens for fingers, so on a computer a mouse press stands in for one.
+      addEventListener('pointerdown', e => {
+        if (e.pointerType === 'mouse') e.target.dispatchEvent(new Event('touchstart', { bubbles: true }));
+      }, true);
+    </script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-334e8b4292bfa8a6bef328feebec7f11.js" defer></script><script src="/_expo/static/js/web/entry-6a04a31d248eb84c1b1dc2a38b9d8621.js" defer></script>
+</body>
+</html>
