@@ -1,4 +1,4 @@
-# awnso
+# awnso chess
 
 A chess clock for two players: https://awnso.github.io
 

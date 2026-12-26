@@ -1,4 +1,4 @@
-const CACHE = 'awnso-90e7b4c12cec';
+const CACHE = 'awnso-51c5ddaf345d';
 const FILES = [
   "/_expo/static/js/web/__common-c984cb93ccac84bdbbbe7c2437cffb3c.js",
   "/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js",
@@ -6,7 +6,7 @@ const FILES = [
   "/_expo/static/js/web/clock-6b7537871e51876804d271cd7a13828c.js",
   "/_expo/static/js/web/clocks-4357bf88c2cc687a2202eed7bc128783.js",
   "/_expo/static/js/web/edit-clock-b7de61c5fa7eee3e610f65b3b49c946c.js",
-  "/_expo/static/js/web/entry-40803586c6d4ce9f128fcfce80325c1f.js",
+  "/_expo/static/js/web/entry-a189f05c5f30c6a35cced632de869b6c.js",
   "/_expo/static/js/web/game-90e0dede4c9345d1ffbc37662875a931.js",
   "/_expo/static/js/web/games-dcb4fa08525b9cd3e89352a2bf52ef10.js",
   "/_expo/static/js/web/index-0f2cd0892c6f44112c09cd805655e663.js",

@@ -1,6 +1,6 @@
 {
-  "name": "awnso",
-  "short_name": "awnso",
+  "name": "awnso chess",
+  "short_name": "awnso chess",
   "description": "A chess clock for two players.",
   "id": "/",
   "start_url": "/",
