@@ -11,7 +11,9 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="apple-touch-icon" href="/icon-180.png" />
     <link rel="manifest" href="/manifest.json" />
+    <link rel="preload" href="/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin />
     <style>
+      @font-face { font-family: Gloock; src: url(/fonts/gloock.woff2) format('woff2'); font-display: swap; }
       html, body { height: 100%; margin: 0; background: #141312; overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-text-size-adjust: 100%; }
       body { position: fixed; inset: 0; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
       input { -webkit-user-select: text; user-select: text; }
@@ -31,6 +33,6 @@
         if (e.pointerType === 'mouse') e.target.dispatchEvent(new Event('touchstart', { bubbles: true }));
       }, true);
     </script>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-323c92ea635ee0d9d742eef0fc2b5f9f.js" defer></script><script src="/_expo/static/js/web/entry-ad56e327cf0694d51be799fd4515d13e.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-106354d9ed5cae584b54b3891aa0445b.js" defer></script><script src="/_expo/static/js/web/entry-36babc254a4b625b337f21a9286369a4.js" defer></script>
 </body>
 </html>
