@@ -1,13 +1,13 @@
-const CACHE = 'awnso-328031883d07';
+const CACHE = 'awnso-892572a320a5';
 const FILES = [
   "/_expo/static/js/web/__common-5a925731ce46b1979266928bc7e5b4af.js",
   "/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js",
   "/_expo/static/js/web/_layout-f96e177092aac741f38ad256c8b41c31.js",
   "/_expo/static/js/web/chesscom-6c9066764096c9a6daf9079ab60f7965.js",
-  "/_expo/static/js/web/clock-bf45d51c63a352e6ef5d6b963a1436f2.js",
+  "/_expo/static/js/web/clock-eb3b6a34830383e3be686b71c19d5ca6.js",
   "/_expo/static/js/web/clocks-af2558754708dabbbf8342baf84716b9.js",
   "/_expo/static/js/web/edit-clock-344a3f185b98b3a0b700e7a701c64148.js",
-  "/_expo/static/js/web/entry-1a5c21a04314a0c8ee4181f4295deec0.js",
+  "/_expo/static/js/web/entry-0d7a02454da548fd82c93188043750cf.js",
   "/_expo/static/js/web/game-67c510b7311268bc979dd5ff99e120c5.js",
   "/_expo/static/js/web/games-8c8603713defd4d3b8cad9aafd13ce9e.js",
   "/_expo/static/js/web/index-b903af698f22200e2f7d57119c6212fe.js",
