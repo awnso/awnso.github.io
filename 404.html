@@ -5,16 +5,24 @@
     <title>awnso chess</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content="A chess clock for two players." />
-    <meta name="theme-color" content="#141312" />
+    <meta name="theme-color" content="#0A3526" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="awnso chess" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="apple-touch-icon" href="/icon-180.png" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="preload" href="/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/dial.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // The app sets this too, but a moment later. The color is in src/theme.ts.
+      try {
+        if (JSON.parse(localStorage.getItem('awnso:settings')).look === 'black') document.documentElement.style.setProperty('--ground', '#060908');
+      } catch {}
+    </script>
     <style>
+      @font-face { font-family: 'Awnso Dial'; src: url(/fonts/dial.woff2) format('woff2'); font-display: swap; }
       @font-face { font-family: Gloock; src: url(/fonts/gloock.woff2) format('woff2'); font-display: swap; }
-      html, body { height: 100%; margin: 0; background: #141312; overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-text-size-adjust: 100%; }
+      html, body { height: 100%; margin: 0; background: var(--ground, #0A3526); overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-text-size-adjust: 100%; }
       body { position: fixed; inset: 0; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
       input { -webkit-user-select: text; user-select: text; }
       #root { display: flex; height: 100%; flex: 1; }
@@ -33,6 +41,6 @@
         if (e.pointerType === 'mouse') e.target.dispatchEvent(new Event('touchstart', { bubbles: true }));
       }, true);
     </script>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-80230c1ea6e6620fabdb49c9a0deb858.js" defer></script><script src="/_expo/static/js/web/entry-2cea96eddae0e4120067586802eb7b94.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-5a925731ce46b1979266928bc7e5b4af.js" defer></script><script src="/_expo/static/js/web/entry-1a5c21a04314a0c8ee4181f4295deec0.js" defer></script>
 </body>
 </html>
