@@ -12,6 +12,7 @@
     <link rel="apple-touch-icon" href="/icon-180.png" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="preload" href="/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/text.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/dial.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       // The app sets this too, but a moment later. The color is in src/theme.ts.
@@ -29,6 +30,7 @@
     </script>
     <style>
       @font-face { font-family: 'Awnso Dial'; src: url(/fonts/dial.woff2) format('woff2'); font-display: swap; }
+      @font-face { font-family: 'Awnso Text'; font-weight: 400 700; src: url(/fonts/text.woff2) format('woff2'); font-display: swap; }
       @font-face { font-family: Gloock; src: url(/fonts/gloock.woff2) format('woff2'); font-display: swap; }
       @font-face { font-family: Jost; font-weight: 300; src: url(/fonts/jost-300.woff2) format('woff2'); font-display: swap; }
       @font-face { font-family: Jost; font-weight: 400; src: url(/fonts/jost-400.woff2) format('woff2'); font-display: swap; }
@@ -57,6 +59,6 @@
         if (e.pointerType === 'mouse') e.target.dispatchEvent(new Event('touchstart', { bubbles: true }));
       }, true);
     </script>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-222c71f86ccbac4d4774ec716f9e2344.js" defer></script><script src="/_expo/static/js/web/entry-d29c98857aeaccbc597c616c05a18500.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-d793c85e3f8fb489670a852817672358.js" defer></script><script src="/_expo/static/js/web/entry-6c0a6a9e5c875330f2312bd5585ce52c.js" defer></script>
 </body>
 </html>
