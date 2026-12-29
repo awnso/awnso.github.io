@@ -1,6 +1,6 @@
-const CACHE = 'awnso-3a76ce714581';
+const CACHE = 'awnso-8ab73bcfa114';
 const FILES = [
-  "/_expo/static/js/web/__common-ea3487a60b5a360b4d1f966ee7ceb2be.js",
+  "/_expo/static/js/web/__common-6a835cb752b8826c38fd6aac54346cbd.js",
   "/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js",
   "/_expo/static/js/web/_layout-d38ac6abdf4c0bcb3011ef41a1803923.js",
   "/_expo/static/js/web/best-65f17bac376f2af97cee064f65b356f9.js",
@@ -13,11 +13,11 @@ const FILES = [
   "/_expo/static/js/web/course-290dc9ab6cd7221c358b1678ef962d60.js",
   "/_expo/static/js/web/drill-b1282e516f6214594a61126a59c24f31.js",
   "/_expo/static/js/web/edit-clock-403bd895de2fd337db10033b86651a8c.js",
-  "/_expo/static/js/web/entry-e241e5edd257b01a2843a182c1153bb8.js",
+  "/_expo/static/js/web/entry-77d336e632a9314ae3baa1f8faa16de9.js",
   "/_expo/static/js/web/game-aa185c5f5a069a555c8c12022e42d142.js",
   "/_expo/static/js/web/games-2c28a0cb70a8f1368679ec803d61655d.js",
   "/_expo/static/js/web/index-a7e8976d42f6de5c755c42da2c3508a0.js",
-  "/_expo/static/js/web/learn-b377765ace3f9bd08be3eeafe65df4b2.js",
+  "/_expo/static/js/web/learn-43a41579ec94e9f25643335950e07236.js",
   "/_expo/static/js/web/openings-8df546b3fee68e335aa4cc5a1c6cd0a6.js",
   "/_expo/static/js/web/players-daebc6e0968a028256b1eb780d86c850.js",
   "/_expo/static/js/web/puzzles-3552e28f63a66dc06024c4acd15b7810.js",
