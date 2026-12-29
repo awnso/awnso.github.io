@@ -15,12 +15,6 @@
     <link rel="preload" href="/fonts/text.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/dial.woff2" as="font" type="font/woff2" crossorigin />
     <script>
-      // The app sets this too, but a moment later. The color is in src/theme.ts.
-      try {
-        if (JSON.parse(localStorage.getItem('awnso:settings')).look === 'black') document.documentElement.style.setProperty('--ground', '#060908');
-      } catch {}
-    </script>
-    <script>
       if (navigator.standalone) {
         const page = document.documentElement;
         page.classList.add('installed');
@@ -37,7 +31,7 @@
       @font-face { font-family: Jost; font-weight: 700; src: url(/fonts/jost-700.woff2) format('woff2'); font-display: swap; }
       @font-face { font-family: 'Big Shoulders'; font-weight: 900; src: url(/fonts/big-900.woff2) format('woff2'); font-display: swap; }
       @font-face { font-family: 'Awnso Code'; src: url(/fonts/code.woff2) format('woff2'); font-display: swap; }
-      html, body { height: 100%; margin: 0; background: var(--behind, var(--ground, #0A3526)); overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-text-size-adjust: 100%; }
+      html, body { height: 100%; margin: 0; background: var(--behind, #0A3526); overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-text-size-adjust: 100%; }
       body { position: fixed; inset: 0; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
       #root { display: flex; height: 100%; flex: 1; }
       /* Installed on an iPhone, 100% stops short of the bottom by the height of the status bar, and 100vh doesn't. */
@@ -59,6 +53,6 @@
         if (e.pointerType === 'mouse') e.target.dispatchEvent(new Event('touchstart', { bubbles: true }));
       }, true);
     </script>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-bad078cd6cf19b2962f89940b37fd92e.js" defer></script><script src="/_expo/static/js/web/entry-9fb6f26c26fc0a86f87de7c0bdc4692c.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-8e4074918d8bb08a737f3e8bd4276f7f.js" defer></script><script src="/_expo/static/js/web/entry-38bf3d32833b8190048c47f938d56f90.js" defer></script>
 </body>
 </html>
